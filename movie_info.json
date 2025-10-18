@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "title": "The Matrix",
+    "genre": "Sci-Fi",
+    "rating": 9
+  },
+  {
+    "id": 2,
+    "title": "Spirited Away",
+    "genre": "Animation",
+    "rating": 10
+  },
+  {
+    "id": 3,
+    "title": "Lake Mungo",
+    "genre": "Horror",
+    "rating": 8
+  },
+  {
+    "id": 4,
+    "title": "Hereditary",
+    "genre": "Horror",
+    "rating": 9
+  },
+  {
+    "title": "new",
+    "genre": "movie",
+    "rating": 9
+  },
+  {
+    "title": "newer",
+    "genre": "movvvie",
+    "rating": 9,
+    "id": 6
+  }
+]

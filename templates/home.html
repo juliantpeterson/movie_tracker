@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Movie Tracker</title>
+    <style>
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        max-width: 800px;
+        margin: 2rem auto;
+        padding: 0 1rem;
+      }
+      form input[type="text"],
+      form input[type="number"] {
+        width: 100%;
+        max-width: 400px;
+      }
+      li {
+        margin-bottom: 0.5rem;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Movie Tracker</h1>
+
+    <h2>These are movies I've watched</h2>
+
+    <ul>
+      {% for movie in movies %}
+      <li>
+        {{ movie.title }} - {{ movie.genre }} - Rated: {{ movie.rating }}/10 -
+        <a href="/delete_movie/{{ movie.id }}">Delete</a>
+      </li>
+      {% endfor %}
+    </ul>
+
+    <h2>Add a New Movie</h2>
+    <form action="/add_movie" method="post">
+      <label for="title">Title:</label>
+      <input type="text" id="title" name="title" required /><br /><br />
+
+      <label for="genre">Genre:</label>
+      <input type="text" id="genre" name="genre" required /><br /><br />
+
+      <label for="rating">Rating (out of 10):</label>
+      <input
+        type="number"
+        id="rating"
+        name="rating"
+        min="0"
+        max="10"
+        required
+      /><br /><br />
+
+      <input type="submit" value="Add Movie" />
+    </form>
+  </body>
+</html>
